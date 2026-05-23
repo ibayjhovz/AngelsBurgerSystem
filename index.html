@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angel Burger POS</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>🍔 Angel POS</h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>POS</li>
+      <li>Inventory</li>
+      <li>Reports</li>
+      <li>Settings</li>
+    </ul>
+  </div>
+
+  <main>
+    <header>
+      <div>
+        <h1>POS & Inventory Management</h1>
+        <p>Modern burger shop dashboard</p>
+      </div>
+      <button class="btn">Generate Report</button>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total Sales</h3>
+        <p>₱12,450</p>
+      </div>
+      <div class="card">
+        <h3>Orders Today</h3>
+        <p>146</p>
+      </div>
+      <div class="card">
+        <h3>Low Stocks</h3>
+        <p>3 Items</p>
+      </div>
+      <div class="card">
+        <h3>Best Seller</h3>
+        <p>Buy 1 Take 1</p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>POS Menu</h2>
+        <div class="products">
+          <div class="product" onclick="addItem('Buy 1 Take 1 Burger', 45)">
+            <h3>B1T1 Burger</h3>
+            <span>₱45</span>
+          </div>
+
+          <div class="product" onclick="addItem('Cheesy Burger', 55)">
+            <h3>Cheesy Burger</h3>
+            <span>₱55</span>
+          </div>
+
+          <div class="product" onclick="addItem('Hotdog Sandwich', 35)">
+            <h3>Hotdog Sandwich</h3>
+            <span>₱35</span>
+          </div>
+
+          <div class="product" onclick="addItem('Coke Mismo', 25)">
+            <h3>Coke Mismo</h3>
+            <span>₱25</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel cart-panel">
+        <h2>Current Order</h2>
+        <ul id="cart"></ul>
+        <div class="total">
+          Total: ₱<span id="total">0</span>
+        </div>
+        <button class="checkout">Checkout</button>
+      </div>
+    </section>
+
+    <section class="inventory">
+      <h2>Inventory Stocks</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Stock</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Burger Buns</td>
+            <td>120</td>
+            <td><span class="good">Good</span></td>
+          </tr>
+          <tr>
+            <td>Beef Patties</td>
+            <td>40</td>
+            <td><span class="warning">Low</span></td>
+          </tr>
+          <tr>
+            <td>Cheese</td>
+            <td>15</td>
+            <td><span class="danger">Critical</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
